@@ -12,7 +12,7 @@
 11|Bu sırada bilgisayarınızı normal şekilde kullanabilirsiniz
 12|Mac uygulamaları
 13|Çalışma ortamı denetleniyor…
-14|Uygulamayı yükle
+14|Uygulama yükle
 15|Ayarlar
 16|Yüklü uygulamalar
 17|İlk Mac uygulamanızı ekleyin
@@ -92,7 +92,7 @@
 91|Yükleniyor…
 92|WSM'nin arka plan hizmeti yanıt vermiyor. WSM'yi kapatıp yeniden açın.
 93|WSM'yi kur
-94|Birkaç dakika sürer, ardından Mac uygulamaları kolayca açılır.
+94|Şimdi birkaç dakika, sonrasında Mac uygulamaları hemen açılır.
 95|Kurulum adımları
 96|Hoş geldiniz
 97|Gözden geçir
@@ -101,7 +101,7 @@
 100|Mac uygulamaları, Windows'ta evinde gibi
 101|WSM bu bilgisayara sessizce bir macOS çalışma ortamı ekler. Bir Mac uygulamasını bir kez yükleyin, her Windows uygulaması gibi açılsın.
 102|Kendi penceresi
-103|Her uygulama masaüstünüzde, hiçbir zaman bir Mac ekranı olarak değil.
+103|Her uygulama masaüstünüzde; Mac ekranı hiç görünmez.
 104|Başlat ve görev çubuğu
 105|Masaüstü simgeleri, Başlat girdileri, görev çubuğuna sabitleme.
 106|Boştayken dinlenir
@@ -172,10 +172,10 @@
 171|Başlangıç ayarları değiştirilemedi.
 172|Apple USB aygıtları aranıyor…
 173|USB desteği kullanılamıyor.
-174|Bu zamanlanamadı. Yeniden deneyin.
-175|WSM, hiçbir Mac uygulaması birkaç dakika açık olmadığında bir sonraki sefer yer açacak.
+174|Zamanlanamadı. Yeniden deneyin.
+175|WSM, birkaç dakika boyunca hiçbir Mac uygulaması açık kalmadığında yer açacak.
 176|Mac uygulamaları bir sabit diskte (
-177|), bu yüzden yavaş başlarlar. Bir SSD onları saniyeler içinde başlatır.
+177|), bu yüzden yavaş başlarlar. SSD ile saniyeler içinde açılırlar.
 178| uygulamalarınıza eklendi.
 179| yüklendi ve açılıyor.
 180|Kaldırıldı:

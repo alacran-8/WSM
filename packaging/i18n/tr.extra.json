@@ -868,7 +868,7 @@
   ],
   [
    "^Mac apps are on a hard disk \\((.+?)\\), so they'll start slowly\\. An SSD makes them start in seconds\\.$",
-   "Mac uygulamaları bir sabit diskte ($1), bu yüzden yavaş başlar. SSD, onların saniyeler içinde başlamasını sağlar."
+   "Mac uygulamaları bir sabit diskte ($1), bu yüzden yavaş başlar. SSD ile saniyeler içinde açılırlar."
   ],
   [
    "^This PC has (\\d+) GB of memory and (\\d+) logical cores\\.$",
